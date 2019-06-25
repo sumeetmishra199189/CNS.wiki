@@ -66,5 +66,26 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |max|	2017.000000|	70237.000000|	3.257192e+08|	75.545700|	2.537110|	74.052200|	77.039200|	57.766200|	2.552740|	54.039700|	61.492700|	21.563700|	21.704800|
 
 ### Unique Values
+|Column Names| Unique Values|
+|---|---|
+|State   |                                         |
+|Year |                                         |
+|Sex    |                                         |
+|Age Group  |                                     |
+|Race and Hispanic Origin |                       |
+|Deaths    |                                        |
+|Population  |                                     |
+|Crude Death Rate|                               |
+|Standard Error for Crude Rate |                 |
+|Low Confidence Limit for Crude Rate|            |
+|Upper Confidence Limit for Crude Rate |          |
+|Age-adjusted Rate  |                             |
+|Standard Error Age-adjusted Rate |               |
+|Lower Confidence Limit for Age-adjusted Rate |   |
+|Upper Confidence for Age-adjusted Rate  |       |
+|State Crude Rate in Range |                       |
+|US Crude Rate  |                                 |
+|US Age-adjusted Rate  |                         |
+|Unit    |  
 ## Relevant Papers
 ## Papers That Cite This Data Set
