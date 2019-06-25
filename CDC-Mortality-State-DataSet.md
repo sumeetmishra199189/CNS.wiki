@@ -68,24 +68,24 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 ### Unique Values
 |Column Names| Unique Values|
 |---|---|
-|State   |                                         |
-|Year |                                         |
-|Sex    |                                         |
-|Age Group  |                                     |
-|Race and Hispanic Origin |                       |
-|Deaths    |                                        |
-|Population  |                                     |
-|Crude Death Rate|                               |
-|Standard Error for Crude Rate |                 |
-|Low Confidence Limit for Crude Rate|            |
-|Upper Confidence Limit for Crude Rate |          |
-|Age-adjusted Rate  |                             |
-|Standard Error Age-adjusted Rate |               |
-|Lower Confidence Limit for Age-adjusted Rate |   |
-|Upper Confidence for Age-adjusted Rate  |       |
-|State Crude Rate in Range |                       |
-|US Crude Rate  |                                 |
-|US Age-adjusted Rate  |                         |
-|Unit    |  
+|State   | 'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California','Colorado', 'Connecticut', 'Delaware', 'District of Columbia','Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana','Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland','Massachusetts', 'Michigan', 'Minnesota', 'Mississippi','Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire','New Jersey', 'New Mexico', 'New York', 'North Carolina','North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania','Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee','Texas', 'United States', 'Utah', 'Vermont', 'Virginia','Washington', 'West Virginia', 'Wisconsin', 'Wyoming'                                 |
+|Year |1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017                                  |
+|Sex    |     'Both Sexes', 'Female', 'Male'                                    |
+|Age Group  |       'All Ages', '0–14', '15–24', '25–34', '35–44', '45–54', '55–64','65–74', '75+' |                        
+|Race and Hispanic Origin |  'All Races-All Origins', 'Hispanic', 'Non-Hispanic Black','Non-Hispanic White'                   |
+|Deaths    | 169,  197,  216, ...,  853, 1074, 1177                                       |
+|Population  | 4430143, 4447100, 4467634, ...,  586107,  585501,  579315                                    |
+|Crude Death Rate|  3.8148,  4.4299,  4.8348, ..., 16.3793, 16.9086, 11.9106                             |
+|Standard Error for Crude Rate |   0.29344, 0.31561, 0.32896, ..., 1.6717 , 1.69938, 1.43387              |
+|Low Confidence Limit for Crude Rate|  3.2396,  3.8112,  4.19  , ..., 13.2673, 13.7425,  9.2672          |
+|Upper Confidence Limit for Crude Rate |  4.3899,  5.0485,  5.4795, ..., 20.0019, 20.5856, 15.0737        |
+|Age-adjusted Rate  |   3.8521,  4.4857,  4.8915, ..., 16.4454, 17.5871, 12.204                          |
+|Standard Error Age-adjusted Rate | 0.29657, 0.31985, 0.33329, ..., 1.7294 , 1.81892, 1.51336              |
+|Lower Confidence Limit for Age-adjusted Rate | 3.2708,  3.8588,  4.2382, ..., 13.2241, 14.195 ,  9.4188  |
+|Upper Confidence for Age-adjusted Rate  | 4.4334,  5.1126,  5.5447, ..., 20.2142, 21.5453, 15.555      |
+|State Crude Rate in Range |  '1.8–7.2', '7.2–10.5', '10.5–12.8', '12.8–16.7', '16.7–57.8', nan,'5.4–5.6', '4.5–5.2', '5.8–5.9', '6.1–6.7', '6.7–10.6', '7.3–7.6','8–8.3', '8.3–8.7', '9.3–10.5', '10.8–20.6', '6.2–7.4', '9.2–11.8','13.6–15', '15.7–17.6', '19–27.5', '3.9–4.6', '5.8–7.3', '8.2–9.1','9.6–10.6', '11.1–14.4', '2–2.2', '2.7–3', '3.1–3.5', '3.6–4.1','4.1–5.1', '4–4.4', '5.1–5.6', '5.8–6.2', '6.2–6.5', '7.3–11.7','4.3–5.3', '6.8–8.8', '10–11.6', '12.5–13.8', '14.6–19.1', '8.2–9','10.6–12.8', '14.8–14.9', '15–17', '18.3–29.1', '8.6–9.2','6.7–7.5', '7.6–8.2', '8.3–8.5', '9.3–15.9', '11.2–11.5','10.5–11.1', '11.6–11.7', '13–14.2', '15.7–30.8', '8–9.6','11.6–14.7', '17.2–18.3', '19–21.4', '23.2–35.8'                     |
+|US Crude Rate  |  6.0382,  6.1882,  6.8057,  8.1766,  8.8881,  9.366 , 10.0884,11.5373, 11.9543, 11.9864, 12.0624, 12.4144, 13.2674, 13.2208,13.9127, 14.7574, 16.304 , 19.6925, 21.5637                               |
+|US Age-adjusted Rate  |  6.057 ,  6.1749,  6.7922,  8.1957,  8.8765,  9.3831, 10.0699,11.4883, 11.8775, 11.8947, 11.9388, 12.2966, 13.1852, 13.1422,13.8005, 14.6831, 16.2923, 19.7851, 21.7048                       |
+|Unit    |  'per 100,000 population'|
 ## Relevant Papers
 ## Papers That Cite This Data Set
