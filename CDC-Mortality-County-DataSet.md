@@ -32,6 +32,17 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |Population    |                                                  object|
 |Estimated Age-adjusted Death Rate, 16 Categories (in ranges) |   object|
 -->
+### Data Dictionary
+|Column Names|Values|
+|--|--|
+|FIPS|1001,  1003,  1005, ..., 56041, 56043, 56045|
+|Year|1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016|
+|State|'Alabama', 'Alaska', 'Iowa', 'Arizona', 'Arkansas', 'California','Colorado', 'Connecticut', 'Delaware', 'District of Columbia','Florida', 'Georgia', 'Kansas', 'Hawaii', 'Idaho', 'Illinois','Texas', 'Indiana', 'Kentucky', 'Louisiana', 'Maine', 'Maryland','Massachusetts', 'Michigan', 'Minnesota', 'Mississippi','Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire','New Jersey', 'New Mexico', 'New York', 'North Carolina','North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania','Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee','Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia','Wisconsin', 'Wyoming'|
+|FIPS State|1,  2, 19,  4,  5,  6,  8,  9, 10, 11, 12, 13, 20, 15, 16, 17, 48,18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36,37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 50, 51, 53, 54, 55, 56|
+|County|'Autauga County, AL', 'Baldwin County, AL', 'Barbour County, AL',..., 'Uinta County, WY', 'WashakieCounty, WY','Weston County, WY'|
+|Population|'42,963', '44,021', '44,889', ..., '6,594', '7,266', '7,234'|
+|Estimated Age-adjusted Death Rate, 16 Categories (in ranges)|'2-3.9', '4-5.9', '6-7.9', '8-9.9', '10-11.9', '12-13.9','14-15.9', '16-17.9', '18-19.9', '20-21.9', '<2', '22-23.9', '24-25.9', '26-27.9', '28-29.9', '30+'|
+
 ### Data Description
 ||FIPS|	Year|	FIPS State|	Population|
 |--|---|---|---|---|
@@ -44,16 +55,7 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |75%|	45083.500000|	2012.000000|	45.000000|	6.508900e+04|
 |max|	56045.000000|	2016.000000|	56.000000|	1.017029e+07|
 
-### Unique Values
-|Column Names|Unique Values|
-|--|--|
-|FIPS|1001,  1003,  1005, ..., 56041, 56043, 56045|
-|Year|1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009,2010, 2011, 2012, 2013, 2014, 2015, 2016|
-|State|'Alabama', 'Alaska', 'Iowa', 'Arizona', 'Arkansas', 'California','Colorado', 'Connecticut', 'Delaware', 'District of Columbia','Florida', 'Georgia', 'Kansas', 'Hawaii', 'Idaho', 'Illinois','Texas', 'Indiana', 'Kentucky', 'Louisiana', 'Maine', 'Maryland','Massachusetts', 'Michigan', 'Minnesota', 'Mississippi','Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire','New Jersey', 'New Mexico', 'New York', 'North Carolina','North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania','Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee','Utah', 'Vermont', 'Virginia', 'Washington', 'West Virginia','Wisconsin', 'Wyoming'|
-|FIPS State|1,  2, 19,  4,  5,  6,  8,  9, 10, 11, 12, 13, 20, 15, 16, 17, 48,18, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36,37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49, 50, 51, 53, 54, 55, 56|
-|County|'Autauga County, AL', 'Baldwin County, AL', 'Barbour County, AL',..., 'Uinta County, WY', 'WashakieCounty, WY','Weston County, WY'|
-|Population|'42,963', '44,021', '44,889', ..., '6,594', '7,266', '7,234'|
-|Estimated Age-adjusted Death Rate, 16 Categories (in ranges)|'2-3.9', '4-5.9', '6-7.9', '8-9.9', '10-11.9', '12-13.9','14-15.9', '16-17.9', '18-19.9', '20-21.9', '<2', '22-23.9', '24-25.9', '26-27.9', '28-29.9', '30+'|
+
 
 ## Relevant Papers
 
