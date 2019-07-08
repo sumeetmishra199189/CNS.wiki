@@ -20,6 +20,7 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |Estimated_Age_Adjusted_Death_Rate| Age adjusted death rates per county|
 
 ## Attribute Information
+<!--
 ### Datatypes
 |Column Names|Datatypes|
 |---|---|
@@ -30,7 +31,7 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |County      |                                                    object|
 |Population    |                                                  object|
 |Estimated Age-adjusted Death Rate, 16 Categories (in ranges) |   object|
-
+-->
 ### Data Description
 ||FIPS|	Year|	FIPS State|	Population|
 |--|---|---|---|---|
