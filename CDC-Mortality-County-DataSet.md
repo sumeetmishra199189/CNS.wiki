@@ -1,5 +1,22 @@
 
 # By Sumeet Mishra
+##Summary
+
+|Variable|	Value|
+|----|-------|
+|Data Set Characteristics|	Multivariate|
+|Number of Instance|56448|
+|Area|	USA|
+|Attribute Characteristics|	Categorical,Integer|
+|Number of Attributes|	7|
+|Missing Values?|No	|
+|Year range|	1999-2016|
+
+##Overview
+
+The data present drug poisoning deaths at the national, state, and county levels. The methods used to generate these county-level estimates differ from previously published methods . Briefly, the updated estimates were generated from Hierarchical Bayesian models with spatial and temporal random effects. With this updated methodology, point estimates are provided along with estimates of uncertainty (95% Credible Intervals), in contrast to prior releases that provided only estimated ranges of rates (e.g., 20-22 deaths per 100,000). Because these Hierarchical Bayesian models were more computationally intensive than the prior models, models including additional years (e.g., 1999-2002) or age-specific terms to compute age-adjusted values were not able to be implemented. Therefore, these updated county-level estimates represent crude death rates from 2003-2017, while the previously published estimates were estimated age-adjusted death rates from 1999-2016. These updated estimates may better capture higher drug overdose death rates in counties with small population sizes or small numbers of deaths.
+
+
 ## Source
 
 We got the dataset from CDC data visualisation website for drug poisoning mortality county wise.
@@ -44,19 +61,19 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |Estimated Age-adjusted Death Rate, 16 Categories (in ranges)|'2-3.9', '4-5.9', '6-7.9', '8-9.9', '10-11.9', '12-13.9','14-15.9', '16-17.9', '18-19.9', '20-21.9', '<2', '22-23.9', '24-25.9', '26-27.9', '28-29.9', '30+'|
 
 ### Data Description
-||FIPS|	Year|	FIPS State|	Population|
-|--|---|---|---|---|
-|count|	56448.000000|	56448.000000|	56448.000000|	5.644800e+04|
-|mean|	30430.185587|	2007.500000|	30.326531|	9.633207e+04|
-|std|	15136.822130|	5.188173|	15.118709|	3.108950e+05|
-|min|	1001.000000|	1999.000000|	1.000000|	5.500000e+01|
-|25%|	19002.500000|	2003.000000|	19.000000|	1.109175e+04|
-|50%|	29182.000000|	2007.500000|	29.000000|	2.543550e+04|
-|75%|	45083.500000|	2012.000000|	45.000000|	6.508900e+04|
-|max|	56045.000000|	2016.000000|	56.000000|	1.017029e+07|
+||Population|
+|--|--|
+|count|       56448.0|
+|mean|        96332.0|
+|std|        310895.0|
+|min|            55.0|
+
+|50%|         25436.0|
+
+|max      |10170292.0|
 
 
 
 ## Relevant Papers
-
+Haffajee, R., Lin, L. A., Bohnert, A. S. B., & Goldstick, J. E. (2019). 3142 U.S. Counties with High Opioid-Overdose Mortality and Low Capacity to Deliver Medications for Opioid Use Disorder: an Observational Study. Journal of Clinical and Translational Science, 3(s1), 129–129[https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2736933]
 ## Papers That Cite This Data Set
