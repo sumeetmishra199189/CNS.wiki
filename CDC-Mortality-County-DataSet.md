@@ -67,13 +67,10 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |mean|        96332.0|
 |std|        310895.0|
 |min|            55.0|
-
 |50%|         25436.0|
-
 |max      |10170292.0|
 
 
 
-## Relevant Papers
-Haffajee, R., Lin, L. A., Bohnert, A. S. B., & Goldstick, J. E. (2019). 3142 U.S. Counties with High Opioid-Overdose Mortality and Low Capacity to Deliver Medications for Opioid Use Disorder: an Observational Study. Journal of Clinical and Translational Science, 3(s1), 129–129[https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2736933]
 ## Papers That Cite This Data Set
+Haffajee, R., Lin, L. A., Bohnert, A. S. B., & Goldstick, J. E. (2019). 3142 U.S. Counties with High Opioid-Overdose Mortality and Low Capacity to Deliver Medications for Opioid Use Disorder: an Observational Study. Journal of Clinical and Translational Science, 3(s1), 129–129[https://doi.org/10.1017/cts.2019.293]
