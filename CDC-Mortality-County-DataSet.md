@@ -14,8 +14,7 @@
 
 ## Overview
 
-The data present drug poisoning deaths at the national, state, and county levels. The methods used to generate these county-level estimates differ from previously published methods . Briefly, the updated estimates were generated from Hierarchical Bayesian models with spatial and temporal random effects. With this updated methodology, point estimates are provided along with estimates of uncertainty (95% Credible Intervals), in contrast to prior releases that provided only estimated ranges of rates (e.g., 20-22 deaths per 100,000). Because these Hierarchical Bayesian models were more computationally intensive than the prior models, models including additional years (e.g., 1999-2002) or age-specific terms to compute age-adjusted values were not able to be implemented. Therefore, these updated county-level estimates represent crude death rates from 2003-2017, while the previously published estimates were estimated age-adjusted death rates from 1999-2016. These updated estimates may better capture higher drug overdose death rates in counties with small population sizes or small numbers of deaths.
-
+The data present drug poisoning deaths at the national, state, and county levels. Briefly, the estimates were generated from estimated ranges of rates (e.g., 20-22 deaths per 100,000).The data has estimated age-adjusted death rates from 1999-2016. 
 
 ## Source
 
