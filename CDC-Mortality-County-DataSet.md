@@ -14,7 +14,7 @@
 
 ## Overview
 
-The data present drug poisoning deaths at the national, state, and county levels. Briefly, the estimates were generated from estimated ranges of rates (e.g., 20-22 deaths per 100,000).The data has estimated age-adjusted death rates from 1999-2016. 
+The data present drug poisoning deaths at the county levels. Briefly, the estimates were generated from estimated ranges of rates (e.g., 20-22 deaths per 100,000).The data has estimated age-adjusted death rates from 1999-2016. 
 
 ## Source
 
