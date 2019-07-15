@@ -94,14 +94,14 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 |Unit    |  'per 100,000 population'|
 ### Data Description
 
-||	Deaths|	Population|	Crude Death Rate|	Standard Error for Crude Rate|	Low Confidence Limit for Crude Rate|	Upper Confidence Limit for Crude Rate|	Age-adjusted Rate|	Standard Error Age-adjusted Rate|	Lower Confidence Limit for Age-adjusted Rate|	Upper Confidence for Age-adjusted Rate|	US Crude Rate	|US Age-adjusted Rate|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-|count|3021.0	|3.021000e+03	|3021.0	|3021.0	|3021.0	|3021.0	|1197.0	|1197.0	|1197.0	|1197.0	|3021.0	|3021.0|
-|mean	|2069.790798	|1.671394e+07	|11.189616	|0.442526	|10.339516	|12.094171	|12.332792	|0.563301	|11.245191	|13.471448	|12.011816	|11.980968|
-|std|	5119.632635|	3.470463e+07|	9.378648|	0.335724|	9.113974|	9.646142|	6.796757|	0.410303|	6.482896|	7.161729|	4.073087|	4.091182|
-|min|	1.000000|	2.381630e+05|	0.038900|	0.014280|	0.008000|	0.095100|	1.820500|	0.046710|	0.940700|	2.210100|	6.038200|	6.057000|
-|50%|	508.000000|	6.483001e+06|	9.359800|	0.366330|	8.448500|	10.289600|	11.306000|	0.478240|	10.204100|	12.347600|	11.986400|	11.894700|
-|max|	70237.000000|	3.257192e+08|	75.545700|	2.537110|	74.052200|	77.039200|	57.766200|	2.552740|	54.039700|	61.492700|	21.563700|	21.704800|
+||Deaths|	Population|Crude Death Rate|Age-adjusted Rate|	US Crude Rate	|US Age-adjusted Rate|
+|--|--|--|--|--|--|--|
+|count|3021.0	|3021.0	|3021.0	|1197.0	|3021.0	|3021.0|
+|mean|2069.79|16713941.0|11.19	|12.33|0.56|11.98|
+|std|	5119.63|34704631.0|	9.38|	6.80|	4.07|	4.09|
+|min|	1.0|	238163.0|	0.04|	1.82|	6.04|	6.06|
+|50%|	508.0|	6483001.0|	9.36|	11.31|	11.99|	11.89|
+|max|	70237.0|325719178.0|	75.55|	57.77|	21.56|	21.70|
 
 ## Papers That Cite This Data Set
 
