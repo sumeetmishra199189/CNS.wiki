@@ -8,8 +8,18 @@
 |Area|	USA|
 |Attribute Characteristics|	Categorical,Integer,Float|
 |Number of Attributes|	19|
-|Missing Values?|1824/3021	|
+|Missing Values?|Yes, 5 Columns	|
 |Year range|	1999-2017|
+
+## Missing Values
+
+|Variable Name| No. of rows Missing | %age of data loss|
+|---|---|---|
+|Age-adjusted Rate|                               1824|60.38%|
+|Standard Error Age-adjusted Rate|                1824|60.38%|
+|Lower Confidence Limit for Age-adjusted Rate|    1824|60.38%|
+|Upper Confidence for Age-adjusted Rate     |     1824|60.38%|
+|State Crude Rate in Range                  |     1824|60.38%|
 
 ## Overview
 
