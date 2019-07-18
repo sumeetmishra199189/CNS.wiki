@@ -75,13 +75,13 @@ https://www.cdc.gov/nchs/data-visualization/drug-poisoning-mortality/
 
 ### Data Description
 ||Population|Model-based Death Rate|
-|--|--|
-|count|       56448.0|
-|mean|        96332.0|
-|std|        310895.0|
-|min|            55.0|
-|50%|         25436.0|
-|max      |10170292.0|
+|--|--|--|
+|count|       47040.0|47040.0|
+|mean|        98391.0|14.0|
+|std|        316425.0|6.0|
+|min |           55.0|2.0|
+|50%  |       25595.0|12.0|
+|max   |   10163507.0|130.0|
 
 
 
