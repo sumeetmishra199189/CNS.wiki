@@ -1,1 +1,1 @@
-Welcome to the CNS wiki!
+![Image Alt](https://github.com/sumeetmishra199189/CNS/raw/master/cns.png)
