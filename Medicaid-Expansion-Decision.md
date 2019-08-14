@@ -1,5 +1,9 @@
 # By Sumeet Mishra
 
+##Pictorial Representation of Medicaid Adopted, Not Adopted and Adopted but not Implemented
+
+https://raw.github.com/sumeetmishra199189/CNS/master/Medicaid/images/medicaid_expansion.png
+
 ## Overview
 
 To date, 37 states (including DC) have adopted the Medicaid expansion and 14 states have not adopted the expansion. Current status for each state is based on KFF tracking and analysis of state expansion activity.
@@ -30,7 +34,7 @@ https://www.kff.org/health-reform/state-indicator/state-activity-around-expandin
 
 ## Papers That Cite This Data Set
 
-https://raw.github.com/sumeetmishra199189/CNS/master/Medicaid/images/medicaid_expansion.png
+
 
 
 
