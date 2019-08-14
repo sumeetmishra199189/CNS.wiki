@@ -30,7 +30,7 @@ https://www.kff.org/health-reform/state-indicator/state-activity-around-expandin
 
 ## Papers That Cite This Data Set
 
-
+https://raw.github.com/sumeetmishra199189/CNS/master/Medicaid/images/medicaid_expansion.png
 
 
 
