@@ -1,5 +1,4 @@
 # By Sumeet Mishra
-## Summary
 
 ## Overview
 
@@ -31,6 +30,7 @@ https://www.kff.org/health-reform/state-indicator/state-activity-around-expandin
 
 ## Papers That Cite This Data Set
 
+[[CNS/Medicaid/images/medicaid_expansion.png]]
 
 
 
