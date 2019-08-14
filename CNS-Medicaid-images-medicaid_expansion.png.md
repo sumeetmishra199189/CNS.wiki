@@ -1,0 +1,1 @@
+Pictorial Representation of Status Of each State of USA regarding Medicaid
