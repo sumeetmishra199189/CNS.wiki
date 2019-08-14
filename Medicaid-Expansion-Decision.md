@@ -2,7 +2,7 @@
 
 ## Pictorial Representation of Medicaid Adopted, Not Adopted and Adopted but not Implemented
 
-https://raw.github.com/sumeetmishra199189/CNS/master/Medicaid/images/medicaid_expansion.png
+! https://raw.github.com/sumeetmishra199189/CNS/master/Medicaid/images/medicaid_expansion.png
 
 ![Image Alt](https://github.com/sumeetmishra199189/CNS/raw/master/Medicaid/images/medicaid_expansion.png)
 
