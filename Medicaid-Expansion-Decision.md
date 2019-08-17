@@ -33,6 +33,7 @@ https://www.kff.org/health-reform/state-indicator/state-activity-around-expandin
 |--|--|
 |Location|'Alabama', 'Alaska', 'Arizona', 'Arkansas', 'California','Colorado', 'Connecticut', 'Delaware', 'District of Columbia','Florida', 'Georgia', 'Hawaii', 'Idaho', 'Illinois', 'Indiana','Iowa', 'Kansas', 'Kentucky', 'Louisiana', 'Maine', 'Maryland','Massachusetts', 'Michigan', 'Minnesota', 'Mississippi','Missouri', 'Montana', 'Nebraska', 'Nevada', 'New Hampshire','New Jersey', 'New Mexico', 'New York', 'North Carolina','North Dakota', 'Ohio', 'Oklahoma', 'Oregon', 'Pennsylvania','Rhode Island', 'South Carolina', 'South Dakota', 'Tennessee','Texas', 'Utah', 'Vermont', 'Virginia', 'Washington','West Virginia', 'Wisconsin', 'Wyoming'|
 |Current Status of Medicaid Expansion Decision|'Not Adopted', 'Adopted'|
+|Adoption Date|nan, '09/01/15', '01/01/14', ' 04/09/19', '02/01/15', '07/01/16','01/10/19', '04/01/14', '01/01/16', '04/01/19', '8/15/2014','01/01/15', '01/01/19'|
 
 ## Papers That Cite This Data Set
 
